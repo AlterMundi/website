@@ -4,6 +4,7 @@ const SIMULATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/simula
 const INVITATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/"
 const LINKEDIN_URL = "https://www.linkedin.com/in/saira-asua-44a7791b4"
 const GITHUB_URL = "https://github.com/SairaAsua"
+const PROTOTYPE_URL = "https://eko.dmn.homes/altagracia/"
 
 const photos = {
   hero: {
@@ -166,6 +167,9 @@ export function Altagracia360() {
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#fff4e6]/90">
               Vecinos con agentes de IA que construyen juntos la Alta Gracia digital y salen a mejorar la real: si mejora la ciudad digital, mejora la ciudad real.
             </p>
+            <a href={PROTOTYPE_URL} target="_blank" rel="noopener noreferrer" className="mt-8 inline-flex min-h-12 items-center justify-center rounded-sm bg-[#e9a23b] px-6 font-semibold text-[#2b1d14] transition-colors hover:bg-[#f2b65c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fff4e6]">
+              Recorré el primer prototipo ↗
+            </a>
             <p className="mt-8 font-mono text-sm text-[#fff4e6]/85">Carta de intención de Saira Asua · Alta Gracia, Córdoba, Argentina</p>
           </div>
           <p className="text-right font-mono text-[11px] text-[#fff4e6]/70"><Credit photo={photos.hero} /></p>
@@ -179,6 +183,12 @@ export function Altagracia360() {
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-[#2b1d14]/85">
             Una maqueta navegable de la ciudad, en desarrollo: de las sierras al Tajamar, la Estancia, la llegada del tren en 1915 y la plaza.
           </p>
+          <p className="mt-4 max-w-3xl text-lg leading-relaxed text-[#2b1d14]/85">
+            El primer prototipo ya está abierto: se recorre desde el navegador, en la compu o el celular, sin registrarse. Tiene museos con datos, la Gruta de Lourdes, la casa de Illia y juegos en sus lugares, como el pulpo de la bateíta.
+          </p>
+          <a href={PROTOTYPE_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-sm bg-[#a4472a] px-6 font-semibold text-[#fff4e6] transition-colors hover:bg-[#8a3a22] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a4472a] focus-visible:ring-offset-2">
+            Entrar a la Alta Gracia virtual ↗
+          </a>
           <div className="mt-8 grid gap-8 md:grid-cols-2">
             <figure>
               <video controls playsInline preload="metadata" poster="/altagracia360/recorrido.jpg" aria-label="Recorrido por la Alta Gracia virtual" className="aspect-video w-full rounded-sm bg-black shadow-lg">
