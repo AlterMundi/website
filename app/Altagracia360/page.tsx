@@ -1,33 +1,32 @@
 import type { Metadata } from "next"
-import { Footer } from "@/components/footer"
-import { Navbar } from "@/components/navbar"
-import { PageBackground } from "@/components/page-background"
 import { Altagracia360 } from "@/components/altagracia360"
 
+const title = "AltaGracIA 360° · Beca Mozilla 2027/2028"
 const description =
-  "AltaGracIA 360°: una ciudad virtual construida en comunidad en Alta Gracia. Primer video y simulación de 12 meses del piloto."
+  "Vecinos con agentes de IA que construyen juntos la Alta Gracia digital y salen a mejorar la real. Carta de intención de Saira Asua."
 
 export const metadata: Metadata = {
-  title: "AltaGracIA 360° — La ciudad que hacemos entre todos",
+  title,
   description,
+  icons: { icon: "/altagracia360/logo.svg", apple: "/altagracia360/logo.svg" },
   alternates: { canonical: "/Altagracia360/" },
   openGraph: {
-    title: "AltaGracIA 360° — La ciudad que hacemos entre todos",
+    type: "website",
+    siteName: "AltaGracIA 360°",
+    locale: "es_AR",
+    title,
     description,
     url: "/Altagracia360/",
-    images: [{ url: "/altagracia360/portada.jpg" }],
+    images: [{ url: "/altagracia360/tajamar-shore.jpg", alt: "El Tajamar de Alta Gracia" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/altagracia360/tajamar-shore.jpg"],
   },
 }
 
 export default function Altagracia360Page() {
-  return (
-    <div className="relative min-h-screen w-full min-w-0 overflow-x-hidden noise-texture">
-      <PageBackground />
-      <Navbar />
-      <main className="pt-14 sm:pt-16 md:pt-20">
-        <Altagracia360 />
-      </main>
-      <Footer />
-    </div>
-  )
+  return <Altagracia360 />
 }

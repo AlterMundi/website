@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AltaGracIA 360°">
+  <circle cx="32" cy="32" r="31" fill="#fff4e6"/>
+  <path d="M32 5a27 27 0 1 1-26.2 20.5" fill="none" stroke="#a4472a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M2.6 21.8l3.4 4.4 4.6-3.2" fill="none" stroke="#a4472a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="41" cy="22" r="5" fill="#e9a23b"/>
+  <path d="M10 41l9-11 6 6 9-12 10 11 4-4 6 10z" fill="#3f6b4a"/>
+  <path d="M12 46c4-2.5 8-2.5 12 0s8 2.5 12 0 8-2.5 12 0" fill="none" stroke="#3b7fa3" stroke-width="3" stroke-linecap="round"/>
+</svg>
