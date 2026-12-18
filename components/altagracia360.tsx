@@ -281,7 +281,7 @@ export function Altagracia360() {
 
         <Section id="recorrido" kicker="Mi recorrido" title="Saira Asua · Sai">
           <p className="text-xl leading-relaxed text-[#2b1d14]">
-            Soy Sai. Tengo 32 años, soy mamá y vivo en Alta Gracia. Con mis hijos fui aprendiendo que a la IA se la entiende haciendo y jugando, y eso es lo que quiero compartir con mi ciudad.
+            Soy Sai. Tengo 32 años, soy mamá y vivo en Alta Gracia. Con mis hijos fui aprendiendo que a la IA se la entiende haciendo y jugando, y eso es lo que quiero compartir con mi ciudad. Trabajo y me formo en AlterMundi.
           </p>
           <p>
             Lo que hago es agarrar una idea dicha al pasar, en un audio o en una charla, y convertirla en algo que funciona: una web, un video, un juego, una ciudad en 3D. No programo a la manera clásica: hablo. Converso con agentes de IA, los dirijo, los corrijo, y entre todos construimos. Empecé hace dos años y hoy trabajo todos los días con agentes que me conocen y me recuerdan.
