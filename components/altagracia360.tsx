@@ -280,6 +280,9 @@ export function Altagracia360() {
         </Section>
 
         <Section id="recorrido" kicker="Mi recorrido" title="Saira Asua · Sai">
+          <p className="text-xl leading-relaxed text-[#2b1d14]">
+            Soy Sai. Tengo 32 años, soy mamá y vivo en Alta Gracia. Con mis hijos fui aprendiendo que a la IA se la entiende haciendo y jugando, y eso es lo que quiero compartir con mi ciudad.
+          </p>
           <Block title="Trabajo público y comunitario">
             <p>
               Coordiné Políticas de Género y Salud Comunitaria en la Municipalidad de Alta Gracia, trabajé como acompañante comunitaria y articulé lo público, lo privado y lo social para promover empleo. Dejé ese trabajo para dedicarme de lleno a la IA.
