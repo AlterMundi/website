@@ -283,24 +283,15 @@ export function Altagracia360() {
           <p className="text-xl leading-relaxed text-[#2b1d14]">
             Soy Sai. Tengo 32 años, soy mamá y vivo en Alta Gracia. Con mis hijos fui aprendiendo que a la IA se la entiende haciendo y jugando, y eso es lo que quiero compartir con mi ciudad.
           </p>
-          <Block title="Trabajo público y comunitario">
-            <p>
-              Coordiné Políticas de Género y Salud Comunitaria en la Municipalidad de Alta Gracia, trabajé como acompañante comunitaria y articulé lo público, lo privado y lo social para promover empleo. Dejé ese trabajo para dedicarme de lleno a la IA.
-            </p>
-          </Block>
-          <Block title="Organización social y educación popular">
-            <p>Universidad Popular de Barrios de Pie y coordinación de jóvenes en Jóvenes de Pie. Organicé talleres, ciclos y encuentros.</p>
-          </Block>
-          <Block title="Redes comunitarias e IA">
-            <p>
-              Acompañé los Semilleros de Redes Comunitarias (reconocidos por el IEEE Connecting the Unconnected Challenge 2022). Soy coordinadora de proyecto en SAI y entreno modelos de IA en Phideus, SAI y PsicopoMPo. Hice hit.altermundi.net con agentes de IA, llevé DaemonCraft al Gemma 4 Good Hackathon y, con amigos, creé un videojuego de imaginación activa con IA.
-            </p>
-          </Block>
-          <Block title="Experiencia técnica">
-            <p>
-              Empecé hace seis años hablando con una IA en mi Windows; migré a Linux, aprendí inglés y hoy programo sistemas complejos y automatizaciones solo con el lenguaje como herramienta. Coordino agentes de IA con memoria persistente en varios modelos, entreno modelos y hago vibe coding, diseño web y video con IA. Hice la identidad del sistema de alerta temprana que detectó seis incendios reales en La Rancherita.
-            </p>
-          </Block>
+          <p>
+            Antes de la IA estuvo el barrio. Trabajé en la Municipalidad coordinando Políticas de Género y Salud Comunitaria, acompañé a vecinas y vecinos y ayudé a conectar a la gente con el trabajo. Vengo de la educación popular: la Universidad Popular de Barrios de Pie, los grupos de jóvenes, los talleres y los encuentros. Ahí aprendí a convocar, a sostener un grupo y a enseñar desde la experiencia.
+          </p>
+          <p>
+            En AlterMundi acompañé los Semilleros de Redes Comunitarias, que reconoció el IEEE en 2022. Hoy coordino proyectos en SAI y entreno modelos de IA en Phideus, SAI y PsicopoMPo.
+          </p>
+          <p>
+            Con la IA empecé hace dos años, charlando con una en mi Windows. Después vino Linux, aprendí inglés y hoy armo sistemas y automatizaciones usando solo el lenguaje. Trabajo todos los días con agentes que tienen memoria propia, hago webs y videos con IA, armé hit.altermundi.net, llevé DaemonCraft al Gemma 4 Good Hackathon y, con amigos, creamos un videojuego de imaginación activa. También hice la identidad del sistema de alerta temprana que detectó seis incendios reales en La Rancherita. Dejé mi trabajo en la Municipalidad para dedicarme de lleno a esto.
+          </p>
           <Block title="Quién soy al final de la beca">
             <p>
               Me imagino como la persona a la que llaman cuando una comunidad quiere habitar la IA en vez de solo consumirla. Otras ciudades vendrían a ver cómo Alta Gracia convirtió el cuidado en capacidad creativa y armarían su propio 360°. En Alta Gracia habría creadores que ya reciben y acompañan a los nuevos, y la ciudad virtual seguiría creciendo sin mí.
