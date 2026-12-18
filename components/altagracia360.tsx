@@ -173,35 +173,6 @@ export function Altagracia360() {
       </header>
 
       <main className="mx-auto max-w-5xl px-5 pb-20 sm:px-8">
-        <section aria-labelledby="video-title" className="grid gap-8 py-12 sm:grid-cols-[minmax(0,320px)_1fr] sm:items-center sm:py-16">
-          <video
-            controls
-            playsInline
-            preload="metadata"
-            poster="/altagracia360/portada.jpg"
-            aria-label="Presentación animada de AltaGracIA 360°"
-            className="mx-auto aspect-[9/16] w-full max-w-[320px] rounded-sm bg-black shadow-lg"
-          >
-            <source src="/altagracia360/presentacion.mp4" type="video/mp4" />
-            <track kind="captions" src="/altagracia360/subtitulos.es.vtt" srcLang="es" label="Español" default />
-          </video>
-          <div>
-            <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#a4472a]">Primer video</p>
-            <h2 id="video-title" className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">La idea en tres minutos</h2>
-            <p className="mt-4 text-lg leading-relaxed text-[#2b1d14]/85">
-              La ciudad que existe, la que recordamos y la que imaginamos, y cómo un aporte en el barrio abre la posibilidad de crear.
-            </p>
-            <div className="mt-6 flex flex-col gap-3">
-              <a href={SIMULATION_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#a4472a] px-6 font-semibold text-white transition-colors hover:bg-[#8a3a21] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a4472a] focus-visible:ring-offset-2">
-                Abrir la simulación de 12 meses ↗
-              </a>
-              <a href={INVITATION_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-sm border-2 border-[#2b1d14]/25 px-6 font-semibold transition-colors hover:border-[#a4472a] hover:text-[#a4472a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a4472a]">
-                Ver la web de invitación ↗
-              </a>
-            </div>
-          </div>
-        </section>
-
         <section aria-labelledby="virtual-title" className="border-t border-[#2b1d14]/15 py-12 sm:py-16">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#a4472a]">El prototipo</p>
           <h2 id="virtual-title" className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">La Alta Gracia virtual en 3D</h2>
