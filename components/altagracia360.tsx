@@ -134,7 +134,7 @@ function FundingCall() {
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#ffd8a8]">Buscamos financiamiento</p>
       <h2 id="financiamiento" className="mt-2 text-2xl font-extrabold tracking-tight sm:text-3xl">Sumate a hacer crecer AltaGracIA 360°</h2>
       <p className="mt-4 max-w-3xl text-base leading-relaxed text-[#fff4e6]/90 sm:text-lg">
-        Nuestro primer socio es la Asociación Civil AlterMundi. Todavía no tenemos otros fondos: el primer mes del piloto lo pondría yo. Estamos postulando a la Beca Mozilla 2027/2028 y buscamos más financiadores, fundaciones, empresas y organismos públicos que quieran acompañar a los primeros 20 creadores y a la Alta Gracia virtual.
+        Nuestro primer socio es la Asociación Civil AlterMundi. Todavía no tenemos otros fondos. Estamos postulando a la Beca Mozilla 2027/2028 y buscamos más financiadores, fundaciones, empresas y organismos públicos que quieran acompañar a los primeros 20 creadores y a la Alta Gracia virtual.
       </p>
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
         <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#e9a23b] px-6 font-semibold text-[#2b1d14] transition-colors hover:bg-[#f2b65c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fff4e6]">
