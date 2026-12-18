@@ -284,13 +284,13 @@ export function Altagracia360() {
             Soy Sai. Tengo 32 años, soy mamá y vivo en Alta Gracia. Con mis hijos fui aprendiendo que a la IA se la entiende haciendo y jugando, y eso es lo que quiero compartir con mi ciudad.
           </p>
           <p>
-            Antes de la IA estuvo el barrio. Trabajé en la Municipalidad coordinando Políticas de Género y Salud Comunitaria, acompañé a vecinas y vecinos y ayudé a conectar a la gente con el trabajo. Vengo de la educación popular: la Universidad Popular de Barrios de Pie, los grupos de jóvenes, los talleres y los encuentros. Ahí aprendí a convocar, a sostener un grupo y a enseñar desde la experiencia.
+            Lo que hago es agarrar una idea dicha al pasar, en un audio o en una charla, y convertirla en algo que funciona: una web, un video, un juego, una ciudad en 3D. No programo a la manera clásica: hablo. Converso con agentes de IA, los dirijo, los corrijo, y entre todos construimos. Empecé hace dos años y hoy trabajo todos los días con agentes que me conocen y me recuerdan.
           </p>
           <p>
-            En AlterMundi acompañé los Semilleros de Redes Comunitarias, que reconoció el IEEE en 2022. Hoy coordino proyectos en SAI y entreno modelos de IA en Phideus, SAI y PsicopoMPo.
+            Vengo del barrio, de la educación popular y de la salud comunitaria, y eso se nota en lo que hago: para mí la tecnología no es un producto para consumir, es algo que una comunidad tiene que poder hacer suyo. Hoy coordino proyectos en SAI y entreno modelos en Phideus y PsicopoMPo.
           </p>
-          <p>
-            Con la IA empecé hace dos años, charlando con una en mi Windows. Después vino Linux, aprendí inglés y hoy armo sistemas y automatizaciones usando solo el lenguaje. Trabajo todos los días con agentes que tienen memoria propia, hago webs y videos con IA, armé hit.altermundi.net, llevé DaemonCraft al Gemma 4 Good Hackathon y, con amigos, creamos un videojuego de imaginación activa. También hice la identidad del sistema de alerta temprana que detectó seis incendios reales en La Rancherita. Dejé mi trabajo en la Municipalidad para dedicarme de lleno a esto.
+          <p className="font-semibold text-[#a4472a]">
+            En el fondo, lo que hago es abrir puertas: que alguien sin título ni inglés también pueda crear.
           </p>
           <Block title="Quién soy al final de la beca">
             <p>
