@@ -1,4 +1,5 @@
 import type { ReactNode } from "react"
+import { PrototypeEmbed } from "@/components/altagracia360-embed"
 
 const SIMULATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/simulacion"
 const INVITATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/"
@@ -189,6 +190,8 @@ export function Altagracia360() {
           <a href={PROTOTYPE_URL} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center justify-center rounded-sm bg-[#a4472a] px-6 font-semibold text-[#fff4e6] transition-colors hover:bg-[#8a3a22] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#a4472a] focus-visible:ring-offset-2">
             Entrar a la Alta Gracia virtual ↗
           </a>
+          <PrototypeEmbed src={PROTOTYPE_URL} poster="/altagracia360/recorrido.jpg" />
+          <p className="mt-3 text-sm text-[#2b1d14]/75">Arrastrá para mirar, Q para viajar y F para caminar; en el celular, con el dedo. Para verla en grande, usá el botón de arriba.</p>
           <div className="mt-8 grid gap-8 md:grid-cols-2">
             <figure>
               <video controls playsInline preload="metadata" poster="/altagracia360/recorrido.jpg" aria-label="Recorrido por la Alta Gracia virtual" className="aspect-video w-full rounded-sm bg-black shadow-lg">
