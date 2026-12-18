@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about/",
     "/learnmore/",
     "/equipo/",
+    "/Altagracia360/",
     ...teamMembers.map((member) => `/equipo/${member.slug}/`),
   ]
   return routes.map((route) => ({
