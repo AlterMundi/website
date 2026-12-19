@@ -1,7 +1,6 @@
 import type { ReactNode } from "react"
 import { PrototypeEmbed } from "@/components/altagracia360-embed"
 
-const SIMULATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/simulacion"
 const INVITATION_URL = "https://altagracia-360.anyprinter001.chatgpt.site/"
 const LINKEDIN_URL = "https://www.linkedin.com/in/saira-asua-44a7791b4"
 const GITHUB_URL = "https://github.com/SairaAsua"
@@ -75,7 +74,7 @@ const milestones = [
   },
   {
     when: "Marzo a mayo 2028",
-    what: "Documentaríamos y abriríamos todo: guías, código, modelo económico y resultados. Los primeros creadores recibirían a los siguientes 20.",
+    what: "Documentaríamos y abriríamos todo: guías, código y resultados. Los primeros creadores recibirían a los siguientes 20.",
   },
 ]
 
@@ -195,9 +194,6 @@ function FundingCall() {
         <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-sm bg-[#e9a23b] px-6 font-semibold text-[#2b1d14] transition-colors hover:bg-[#f2b65c] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fff4e6]">
           Escribile a Sai ↗
         </a>
-        <a href={SIMULATION_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center rounded-sm border-2 border-[#fff4e6]/50 px-6 font-semibold transition-colors hover:border-[#fff4e6] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#fff4e6]">
-          Ver el modelo económico ↗
-        </a>
       </div>
     </aside>
   )
@@ -297,13 +293,13 @@ export function Altagracia360() {
 
         <Section id="hoy" kicker="Dónde estamos hoy" title="Una idea con prototipo y un núcleo de 5 personas">
           <p>
-            Tenemos una web de invitación con inscripción, una simulación de 12 meses con escenarios editables, una presentación y un prototipo en desarrollo de la Alta Gracia virtual en 3D (la Estancia, la llegada del tren en 1915, la plaza). El piloto empezaría con 20 creadores. Mediríamos horas aportadas, personas activas, historias preservadas, mejoras en el territorio y proyectos creativos que nazcan.
+            Tenemos una web de invitación con inscripción, una presentación y un prototipo en desarrollo de la Alta Gracia virtual en 3D (la Estancia, la llegada del tren en 1915, la plaza). El piloto empezaría con 20 creadores. Mediríamos horas aportadas, personas activas, historias preservadas, mejoras en el territorio y proyectos creativos que nazcan.
           </p>
           <Block title="Qué produce">
             <Tags items={["Plataforma o herramienta tecnológica", "Herramienta de organización comunitaria", "Recursos educativos", "Obra creativa o artística"]} />
           </Block>
           <Block title="Etapa">
-            <p>Concepto con prototipo: la Alta Gracia virtual en 3D y la simulación están en desarrollo.</p>
+            <p>Concepto con prototipo: la Alta Gracia virtual en 3D está en desarrollo.</p>
           </Block>
         </Section>
 
@@ -425,7 +421,6 @@ export function Altagracia360() {
               <a className="underline underline-offset-4 hover:text-[#a4472a]" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>
               <a className="underline underline-offset-4 hover:text-[#a4472a]" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
               <a className="underline underline-offset-4 hover:text-[#a4472a]" href={INVITATION_URL} target="_blank" rel="noopener noreferrer">Web de invitación</a>
-              <a className="underline underline-offset-4 hover:text-[#a4472a]" href={SIMULATION_URL} target="_blank" rel="noopener noreferrer">Simulación</a>
             </p>
           </div>
           <p className="max-w-sm text-xs">Fotos reales de Alta Gracia publicadas en Wikimedia Commons; cada una lleva su autoría y licencia.</p>
