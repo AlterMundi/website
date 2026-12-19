@@ -81,53 +81,53 @@ const milestones = [
 
 const learningBlocks = [
   {
-    name: "Conocer a tu Daimon",
+    name: "Nuestra base",
     when: "Junio y julio 2027",
     sessions: [
-      { title: "Bienvenida: la ciudad que queremos", inPerson: "Ronda de presentación y un gran mapa de papel de Alta Gracia: qué existe, qué recordamos, qué imaginamos.", learn: "Qué es la IA, qué es un agente y qué es un Daimon." },
-      { title: "Hablar para crear", inPerson: "Primera charla de cada persona con su Daimon, por voz y desde el celular.", learn: "A pedir con claridad, corregir y volver a intentar: la palabra como herramienta." },
-      { title: "Memoria y cuidado", inPerson: "Taller de privacidad y consentimiento con ejemplos de la vida diaria.", learn: "Qué recuerda un agente, qué datos compartir y de quién es lo que creamos." },
-      { title: "Mi idea", inPerson: "Cada persona cuenta una idea propia o un emprendimiento y el grupo le devuelve preguntas.", learn: "A convertir una idea en un primer plan con pasos." },
+      { title: "Conocer a tu Daimon", inPerson: "Ronda de presentación y primera charla de cada persona con su Daimon, por voz y desde el celular.", learn: "Qué es la IA, qué es un agente y qué es un Daimon; pedir con claridad y corregir.", proof: "Algo pequeño creado hablando." },
+      { title: "Cuidar la compu y las cuentas", inPerson: "Taller con las compus y los celulares de cada persona.", learn: "Contraseñas, doble factor, actualizaciones, copias de seguridad y por qué las claves nunca van al chat.", proof: "Doble factor activado y una copia de seguridad hecha." },
+      { title: "El espacio común", inPerson: "Armamos juntos los acuerdos del espacio y de las máquinas compartidas.", learn: "Turnos, orden, espacio en disco y dejar todo como lo encontramos.", proof: "El acuerdo del grupo, escrito y a la vista." },
+      { title: "Ordenar la información", inPerson: "Cada persona arma la carpeta de su proyecto.", learn: "Nombres, carpetas, fuentes, permisos y qué es privado.", proof: "Una carpeta ordenada con su archivo de fuentes." },
     ],
   },
   {
-    name: "La ciudad que recordamos",
+    name: "Trabajar en equipo",
     when: "Agosto y septiembre 2027",
     sessions: [
-      { title: "Escuchar", inPerson: "Práctica de entrevista en parejas y acuerdo de qué se puede grabar.", learn: "A entrevistar, pedir permiso y grabar con el celular." },
-      { title: "Historias del barrio", inPerson: "Salida en duplas para entrevistar a vecinas y vecinos, sobre todo adultos mayores.", learn: "A transcribir y resumir con IA sin perder la voz de quien cuenta." },
-      { title: "Fotos y archivo", inPerson: "Jornada para digitalizar fotos familiares y del archivo de la ciudad.", learn: "A ordenar, describir y citar fuentes con el Daimon." },
-      { title: "Validar entre todos", inPerson: "Ronda de revisión: cada material se acepta, se corrige o se guarda en privado.", learn: "El ciclo de una tarea: evidencia, validación y crédito." },
+      { title: "Git: guardar versiones", inPerson: "Primer repositorio de cada persona, junto a su Daimon.", learn: "Guardar versiones, ver qué cambió y volver atrás.", proof: "Un repositorio con tres versiones propias." },
+      { title: "Issues: de la idea a la tarea", inPerson: "Llevamos las ideas del grupo a un tablero común.", learn: "Escribir una tarea clara, asignarla y cerrarla con evidencia.", proof: "Un issue abierto y cerrado con evidencia." },
+      { title: "Revisar entre compañeros", inPerson: "En parejas, cada persona revisa el trabajo de la otra.", learn: "Pedir revisión, dar devoluciones y sumar el aporte de otra persona.", proof: "Una revisión hecha y un cambio incorporado." },
+      { title: "Validar entre todos", inPerson: "Ronda de revisión de las tareas del mes.", learn: "El ciclo de una tarea: evidencia, validación y crédito.", proof: "La primera tarea validada con su crédito." },
     ],
   },
   {
-    name: "La ciudad que existe",
+    name: "Publicar",
     when: "Octubre y noviembre 2027",
     sessions: [
-      { title: "Mapear el barrio", inPerson: "Recorrido a pie por una zona: árboles, baldíos, microbasurales y comercios.", learn: "Mapas abiertos y cómo cargar lo que vemos." },
-      { title: "Captura 3D", inPerson: "Escaneo con el celular de una fachada, un objeto o una escultura.", learn: "Captura 3D y qué sirve para la ciudad virtual." },
-      { title: "Construir la Alta Gracia virtual", inPerson: "Armado en grupo de un lugar en el mundo 3D.", learn: "Cómo se arma una escena junto a los agentes." },
-      { title: "Probar con vecinos", inPerson: "Vecinos que no participan prueban el recorrido en su celular.", learn: "A escuchar devoluciones y mejorar." },
+      { title: "Mi primera web", inPerson: "Cada persona arma con su Daimon una web sobre su idea.", learn: "Cómo está hecha una web y cómo cambiarla hablando.", proof: "Una web propia que se abre en la compu." },
+      { title: "Publicarla", inPerson: "Subimos las webs y las probamos en los celulares del grupo.", learn: "Del archivo al link: hosting, publicación y quién puede verla.", proof: "El link abre en el celular de otra persona." },
+      { title: "Infraestructura", inPerson: "Visita a una red comunitaria y a un servidor con AlterMundi.", learn: "Qué es un servidor, un dominio y una red comunitaria, y cuánto cuesta tener los propios.", proof: "Un dibujo del camino que hace nuestra web hasta el celular." },
+      { title: "Revisar lo que hizo la IA", inPerson: "Probamos las webs entre todos antes de mostrarlas.", learn: "Comprobar que funcione, cuidar la privacidad y no confiar a ciegas en la IA.", proof: "La lista de chequeo completa antes de publicar." },
+    ],
+  },
+  {
+    name: "La ciudad que recordamos y la que existe",
+    when: "Diciembre 2027 y enero 2028",
+    sessions: [
+      { title: "Historias del barrio", inPerson: "Salida en duplas para entrevistar a vecinas y vecinos, acordando qué se puede grabar.", learn: "Entrevistar, transcribir y resumir sin perder la voz de quien cuenta.", proof: "Una historia autorizada." },
+      { title: "Fotos y archivo", inPerson: "Jornada para digitalizar fotos familiares y del archivo de la ciudad.", learn: "Ordenar, describir y citar fuentes.", proof: "Fotos con su descripción y su fuente." },
+      { title: "Mapear el barrio", inPerson: "Recorrido a pie: árboles, baldíos, microbasurales y comercios.", learn: "Mapas abiertos y cómo cargar lo que vemos.", proof: "Puntos cargados en el mapa." },
+      { title: "Captura 3D y ciudad virtual", inPerson: "Escaneo con el celular de una fachada o un objeto para sumarlo a la Alta Gracia virtual.", learn: "Captura 3D y cómo se arma una escena junto a los agentes.", proof: "Un lugar nuevo en la ciudad virtual." },
     ],
   },
   {
     name: "De lo digital a lo real",
-    when: "Diciembre 2027 y enero 2028",
-    sessions: [
-      { title: "Qué le falta a la ciudad", inPerson: "Con los mapas y las propuestas de los Daimons, el grupo elige una mejora concreta.", learn: "A leer datos, priorizar y decidir en comunidad." },
-      { title: "Plantar", inPerson: "Jornada de plantación de árboles en un espacio elegido.", learn: "A registrar una acción y hacerle seguimiento." },
-      { title: "Agua y energía", inPerson: "Visita al Tajamar y relevamiento de consumo en una casa o un comercio.", learn: "A medir, comparar y proponer mejoras." },
-      { title: "Redes comunitarias", inPerson: "Taller con AlterMundi sobre redes comunitarias y LibreRouter.", learn: "Cómo se conecta un barrio y por qué importan los servidores propios." },
-    ],
-  },
-  {
-    name: "Crear y abrir",
     when: "Febrero y marzo 2028",
     sessions: [
-      { title: "Un servicio para un comercio", inPerson: "Visita a un comercio para armar juntos su lugar en la ciudad virtual.", learn: "Presupuesto, acuerdo y entrega." },
-      { title: "Laboratorio de proyectos", inPerson: "Cada persona avanza su idea con los créditos que ganó.", learn: "Herramientas de IA para su proyecto: juego, video, web o música." },
-      { title: "Festival", inPerson: "Preparación de una experiencia para el festival de Colectividades.", learn: "A crear algo para el público y probarlo." },
-      { title: "Muestra y bienvenida", inPerson: "Muestra abierta a la ciudad: cada creador presenta lo que hizo y recibe a una persona de los 20 siguientes.", learn: "A documentar, contar y enseñar." },
+      { title: "Cuidar la ciudad", inPerson: "Jornada de plantación o de cuidado del agua en el Tajamar.", learn: "Elegir una mejora con datos y hacerle seguimiento.", proof: "La acción registrada con fotos y lugar." },
+      { title: "Un servicio para un comercio", inPerson: "Visita a un comercio para armar juntos su lugar en la ciudad virtual.", learn: "Presupuesto, acuerdo y entrega.", proof: "Un comercio que aprueba su entrega." },
+      { title: "Festival", inPerson: "Preparación de una experiencia para el festival de Colectividades.", learn: "Crear algo para el público y probarlo.", proof: "La experiencia probada por gente de afuera." },
+      { title: "Muestra y bienvenida", inPerson: "Muestra abierta a la ciudad: cada creador presenta lo que hizo y recibe a una persona de los 20 siguientes.", learn: "Documentar, contar y enseñar.", proof: "Una persona nueva acompañada." },
     ],
   },
 ]
@@ -312,8 +312,14 @@ export function Altagracia360() {
             AltaGracIA 360° es también una escuela abierta: aprendemos a usar la IA aplicándola a un proyecto real, la Alta Gracia virtual y las mejoras en la ciudad. No hace falta saber programar ni hablar inglés: se aprende haciendo, en grupo y con el propio Daimon.
           </p>
           <p>
-            Los primeros 20 creadores harían 20 encuentros, uno cada dos semanas. Cada mes suman dos encuentros presenciales de tres horas, seis horas de tareas en el territorio y doce horas digitales con su Daimon. Al terminar, el espacio sigue abierto como laboratorio y cada creador acompaña a una persona de los 20 siguientes.
+            Lo que casi ningún curso de vibe coding enseña es el centro de esta escuela: cuidar la compu y los espacios comunes, ordenar la información, usar git e issues, trabajar en equipo, publicar una web y entender la infraestructura.
           </p>
+          <p>
+            El recorrido es una Oca de los Creadores, inspirada en la que armamos para la Escuela de la Creatividad de los peques: cada encuentro es un casillero con un superpoder y una prueba concreta. La Oca avanza con lo que hizo cada persona, no con lo que generó la IA.
+          </p>
+          <p>
+            Los primeros 20 creadores harían 20 encuentros, uno cada dos semanas. Cada mes suman dos encuentros presenciales de tres horas, seis horas de tareas en el territorio y doce horas digitales con su Daimon. Al terminar, el espacio sigue abierto como laboratorio y cada creador acompaña a una persona de los 20 siguientes.
+</p>
           <div className="space-y-10 pt-2">
             {learningBlocks.map((block, bi) => (
               <div key={block.name}>
@@ -327,6 +333,7 @@ export function Altagracia360() {
                       </p>
                       <p className="mt-2"><span className="font-semibold text-[#2b1d14]">En persona:</span> {session.inPerson}</p>
                       <p className="mt-1"><span className="font-semibold text-[#2b1d14]">Aprendemos:</span> {session.learn}</p>
+                      <p className="mt-1"><span className="font-semibold text-[#2b1d14]">Prueba:</span> {session.proof}</p>
                     </li>
                   ))}
                 </ol>
