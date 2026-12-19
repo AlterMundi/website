@@ -63,7 +63,7 @@ const photos = {
 const milestones = [
   {
     when: "Junio a agosto 2027",
-    what: "Con el financiamiento se suman más vecinos, como creadores o como fuentes de información y memoria. Arrancarían los primeros 20 creadores, cada uno con su Daimon. Catálogo de tareas, registro de horas y validación. Primera historia autorizada, un comercio, una captura 3D y el recorrido desde el celular.",
+    what: "Con el financiamiento se suman más vecinos, como creadores o como fuentes de información y memoria. Arrancarían los primeros 20 creadores, cada uno con su Daimon, con la formación completa en modo intensivo: los 20 encuentros de la Oca de los Creadores. Catálogo de tareas, registro de horas y validación. Primera historia autorizada, un comercio, una captura 3D y el recorrido desde el celular.",
   },
   {
     when: "Septiembre a noviembre 2027",
@@ -82,7 +82,7 @@ const milestones = [
 const learningBlocks = [
   {
     name: "Nuestra base",
-    when: "Junio y julio 2027",
+    when: "Junio 2027 · semanas 1 y 2",
     sessions: [
       { title: "Conocer a tu Daimon", inPerson: "Ronda de presentación y primera charla de cada persona con su Daimon, por voz y desde el celular.", learn: "Qué es la IA, qué es un agente y qué es un Daimon; pedir con claridad y corregir.", proof: "Algo pequeño creado hablando." },
       { title: "Cuidar la compu y las cuentas", inPerson: "Taller con las compus y los celulares de cada persona.", learn: "Contraseñas, doble factor, actualizaciones, copias de seguridad y por qué las claves nunca van al chat.", proof: "Doble factor activado y una copia de seguridad hecha." },
@@ -92,17 +92,17 @@ const learningBlocks = [
   },
   {
     name: "Trabajar en equipo",
-    when: "Agosto y septiembre 2027",
+    when: "Junio 2027 · semanas 3 y 4",
     sessions: [
       { title: "Git: guardar versiones", inPerson: "Primer repositorio de cada persona, junto a su Daimon.", learn: "Guardar versiones, ver qué cambió y volver atrás.", proof: "Un repositorio con tres versiones propias." },
       { title: "Issues: de la idea a la tarea", inPerson: "Llevamos las ideas del grupo a un tablero común.", learn: "Escribir una tarea clara, asignarla y cerrarla con evidencia.", proof: "Un issue abierto y cerrado con evidencia." },
       { title: "Revisar entre compañeros", inPerson: "En parejas, cada persona revisa el trabajo de la otra.", learn: "Pedir revisión, dar devoluciones y sumar el aporte de otra persona.", proof: "Una revisión hecha y un cambio incorporado." },
-      { title: "Validar entre todos", inPerson: "Ronda de revisión de las tareas del mes.", learn: "El ciclo de una tarea: evidencia, validación y crédito.", proof: "La primera tarea validada con su crédito." },
+      { title: "Validar entre todos", inPerson: "Ronda de revisión de las tareas de la semana.", learn: "El ciclo de una tarea: evidencia, validación y crédito.", proof: "La primera tarea validada con su crédito." },
     ],
   },
   {
     name: "Publicar",
-    when: "Octubre y noviembre 2027",
+    when: "Julio 2027 · semanas 5 y 6",
     sessions: [
       { title: "Mi primera web", inPerson: "Cada persona arma con su Daimon una web sobre su idea.", learn: "Cómo está hecha una web y cómo cambiarla hablando.", proof: "Una web propia que se abre en la compu." },
       { title: "Publicarla", inPerson: "Subimos las webs y las probamos en los celulares del grupo.", learn: "Del archivo al link: hosting, publicación y quién puede verla.", proof: "El link abre en el celular de otra persona." },
@@ -112,7 +112,7 @@ const learningBlocks = [
   },
   {
     name: "La ciudad que recordamos y la que existe",
-    when: "Diciembre 2027 y enero 2028",
+    when: "Julio 2027 · semanas 7 y 8",
     sessions: [
       { title: "Historias del barrio", inPerson: "Salida en duplas para entrevistar a vecinas y vecinos, acordando qué se puede grabar.", learn: "Entrevistar, transcribir y resumir sin perder la voz de quien cuenta.", proof: "Una historia autorizada." },
       { title: "Fotos y archivo", inPerson: "Jornada para digitalizar fotos familiares y del archivo de la ciudad.", learn: "Ordenar, describir y citar fuentes.", proof: "Fotos con su descripción y su fuente." },
@@ -122,11 +122,11 @@ const learningBlocks = [
   },
   {
     name: "De lo digital a lo real",
-    when: "Febrero y marzo 2028",
+    when: "Agosto 2027 · semanas 9 y 10",
     sessions: [
       { title: "Cuidar la ciudad", inPerson: "Jornada de plantación o de cuidado del agua en el Tajamar.", learn: "Elegir una mejora con datos y hacerle seguimiento.", proof: "La acción registrada con fotos y lugar." },
       { title: "Un servicio para un comercio", inPerson: "Visita a un comercio para armar juntos su lugar en la ciudad virtual.", learn: "Presupuesto, acuerdo y entrega.", proof: "Un comercio que aprueba su entrega." },
-      { title: "Festival", inPerson: "Preparación de una experiencia para el festival de Colectividades.", learn: "Crear algo para el público y probarlo.", proof: "La experiencia probada por gente de afuera." },
+      { title: "Festival", inPerson: "Empezamos a preparar una experiencia para el festival de Colectividades.", learn: "Crear algo para el público y probarlo.", proof: "Un primer prototipo probado por gente de afuera." },
       { title: "Muestra y bienvenida", inPerson: "Muestra abierta a la ciudad: cada creador presenta lo que hizo y recibe a una persona de los 20 siguientes.", learn: "Documentar, contar y enseñar.", proof: "Una persona nueva acompañada." },
     ],
   },
@@ -318,12 +318,12 @@ export function Altagracia360() {
             El recorrido es una Oca de los Creadores, inspirada en la que armamos para la Escuela de la Creatividad de los peques: cada encuentro es un casillero con un superpoder y una prueba concreta. La Oca avanza con lo que hizo cada persona, no con lo que generó la IA.
           </p>
           <p>
-            Los primeros 20 creadores harían 20 encuentros, uno cada dos semanas. Cada mes suman dos encuentros presenciales de tres horas, seis horas de tareas en el territorio y doce horas digitales con su Daimon. Al terminar, el espacio sigue abierto como laboratorio y cada creador acompaña a una persona de los 20 siguientes.
+            La formación es intensiva y entra completa en el primer bloque de la beca, de junio a agosto de 2027: los primeros 20 creadores harían los 20 encuentros en diez semanas, dos por semana. Cada encuentro es presencial, de tres horas, y entre uno y otro hay tareas en el territorio y práctica con su Daimon. Después, el resto de la beca es el laboratorio: hacer crecer la Alta Gracia virtual, mejorar la real y que cada creador acompañe a una persona de los 20 siguientes.
 </p>
           <div className="space-y-10 pt-2">
             {learningBlocks.map((block, bi) => (
               <div key={block.name}>
-                <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#a4472a]">Bloque {bi + 1} · {block.when}</p>
+                <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#a4472a]">Tramo {bi + 1} · {block.when}</p>
                 <h3 className="mt-1 text-lg font-extrabold text-[#2b1d14] sm:text-xl">{block.name}</h3>
                 <ol className="mt-4 grid gap-3 sm:grid-cols-2">
                   {block.sessions.map((session, si) => (
