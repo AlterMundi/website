@@ -79,6 +79,59 @@ const milestones = [
   },
 ]
 
+const learningBlocks = [
+  {
+    name: "Conocer a tu Daimon",
+    when: "Junio y julio 2027",
+    sessions: [
+      { title: "Bienvenida: la ciudad que queremos", inPerson: "Ronda de presentación y un gran mapa de papel de Alta Gracia: qué existe, qué recordamos, qué imaginamos.", learn: "Qué es la IA, qué es un agente y qué es un Daimon." },
+      { title: "Hablar para crear", inPerson: "Primera charla de cada persona con su Daimon, por voz y desde el celular.", learn: "A pedir con claridad, corregir y volver a intentar: la palabra como herramienta." },
+      { title: "Memoria y cuidado", inPerson: "Taller de privacidad y consentimiento con ejemplos de la vida diaria.", learn: "Qué recuerda un agente, qué datos compartir y de quién es lo que creamos." },
+      { title: "Mi idea", inPerson: "Cada persona cuenta una idea propia o un emprendimiento y el grupo le devuelve preguntas.", learn: "A convertir una idea en un primer plan con pasos." },
+    ],
+  },
+  {
+    name: "La ciudad que recordamos",
+    when: "Agosto y septiembre 2027",
+    sessions: [
+      { title: "Escuchar", inPerson: "Práctica de entrevista en parejas y acuerdo de qué se puede grabar.", learn: "A entrevistar, pedir permiso y grabar con el celular." },
+      { title: "Historias del barrio", inPerson: "Salida en duplas para entrevistar a vecinas y vecinos, sobre todo adultos mayores.", learn: "A transcribir y resumir con IA sin perder la voz de quien cuenta." },
+      { title: "Fotos y archivo", inPerson: "Jornada para digitalizar fotos familiares y del archivo de la ciudad.", learn: "A ordenar, describir y citar fuentes con el Daimon." },
+      { title: "Validar entre todos", inPerson: "Ronda de revisión: cada material se acepta, se corrige o se guarda en privado.", learn: "El ciclo de una tarea: evidencia, validación y crédito." },
+    ],
+  },
+  {
+    name: "La ciudad que existe",
+    when: "Octubre y noviembre 2027",
+    sessions: [
+      { title: "Mapear el barrio", inPerson: "Recorrido a pie por una zona: árboles, baldíos, microbasurales y comercios.", learn: "Mapas abiertos y cómo cargar lo que vemos." },
+      { title: "Captura 3D", inPerson: "Escaneo con el celular de una fachada, un objeto o una escultura.", learn: "Captura 3D y qué sirve para la ciudad virtual." },
+      { title: "Construir la Alta Gracia virtual", inPerson: "Armado en grupo de un lugar en el mundo 3D.", learn: "Cómo se arma una escena junto a los agentes." },
+      { title: "Probar con vecinos", inPerson: "Vecinos que no participan prueban el recorrido en su celular.", learn: "A escuchar devoluciones y mejorar." },
+    ],
+  },
+  {
+    name: "De lo digital a lo real",
+    when: "Diciembre 2027 y enero 2028",
+    sessions: [
+      { title: "Qué le falta a la ciudad", inPerson: "Con los mapas y las propuestas de los Daimons, el grupo elige una mejora concreta.", learn: "A leer datos, priorizar y decidir en comunidad." },
+      { title: "Plantar", inPerson: "Jornada de plantación de árboles en un espacio elegido.", learn: "A registrar una acción y hacerle seguimiento." },
+      { title: "Agua y energía", inPerson: "Visita al Tajamar y relevamiento de consumo en una casa o un comercio.", learn: "A medir, comparar y proponer mejoras." },
+      { title: "Redes comunitarias", inPerson: "Taller con AlterMundi sobre redes comunitarias y LibreRouter.", learn: "Cómo se conecta un barrio y por qué importan los servidores propios." },
+    ],
+  },
+  {
+    name: "Crear y abrir",
+    when: "Febrero y marzo 2028",
+    sessions: [
+      { title: "Un servicio para un comercio", inPerson: "Visita a un comercio para armar juntos su lugar en la ciudad virtual.", learn: "Presupuesto, acuerdo y entrega." },
+      { title: "Laboratorio de proyectos", inPerson: "Cada persona avanza su idea con los créditos que ganó.", learn: "Herramientas de IA para su proyecto: juego, video, web o música." },
+      { title: "Festival", inPerson: "Preparación de una experiencia para el festival de Colectividades.", learn: "A crear algo para el público y probarlo." },
+      { title: "Muestra y bienvenida", inPerson: "Muestra abierta a la ciudad: cada creador presenta lo que hizo y recibe a una persona de los 20 siguientes.", learn: "A documentar, contar y enseñar." },
+    ],
+  },
+]
+
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`}>
@@ -252,6 +305,35 @@ export function Altagracia360() {
           <Block title="Etapa">
             <p>Concepto con prototipo: la Alta Gracia virtual en 3D y la simulación están en desarrollo.</p>
           </Block>
+        </Section>
+
+        <Section id="aprender" kicker="Aprender haciendo" title="Un espacio de aprendizaje continuo">
+          <p>
+            AltaGracIA 360° es también una escuela abierta: aprendemos a usar la IA aplicándola a un proyecto real, la Alta Gracia virtual y las mejoras en la ciudad. No hace falta saber programar ni hablar inglés: se aprende haciendo, en grupo y con el propio Daimon.
+          </p>
+          <p>
+            Los primeros 20 creadores harían 20 encuentros, uno cada dos semanas. Cada mes suman dos encuentros presenciales de tres horas, seis horas de tareas en el territorio y doce horas digitales con su Daimon. Al terminar, el espacio sigue abierto como laboratorio y cada creador acompaña a una persona de los 20 siguientes.
+          </p>
+          <div className="space-y-10 pt-2">
+            {learningBlocks.map((block, bi) => (
+              <div key={block.name}>
+                <p className="font-mono text-xs uppercase tracking-[0.16em] text-[#a4472a]">Bloque {bi + 1} · {block.when}</p>
+                <h3 className="mt-1 text-lg font-extrabold text-[#2b1d14] sm:text-xl">{block.name}</h3>
+                <ol className="mt-4 grid gap-3 sm:grid-cols-2">
+                  {block.sessions.map((session, si) => (
+                    <li key={session.title} className="rounded-sm border border-[#2b1d14]/10 bg-white/70 p-4 text-[15px] leading-relaxed sm:text-base">
+                      <p className="font-extrabold text-[#2b1d14]">
+                        <span className="font-mono text-[#a4472a]">{String(bi * 4 + si + 1).padStart(2, "0")}</span> {session.title}
+                      </p>
+                      <p className="mt-2"><span className="font-semibold text-[#2b1d14]">En persona:</span> {session.inPerson}</p>
+                      <p className="mt-1"><span className="font-semibold text-[#2b1d14]">Aprendemos:</span> {session.learn}</p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ))}
+          </div>
+          <p className="text-base italic text-[#2b1d14]/70">Es una propuesta inicial: el programa lo terminamos de armar con el grupo.</p>
         </Section>
 
         <Section id="impacto" kicker="Impacto" title="Si esto funciona más allá de lo que soñamos">
